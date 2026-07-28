@@ -1,7 +1,12 @@
 
-  # Roomie project
+  # Who's my Roomie?
+  <img width="935" height="474" alt="image" src="https://github.com/user-attachments/assets/ac1be222-1816-484b-9ee9-69c532ff3833" />
+  <img width="937" height="477" alt="image" src="https://github.com/user-attachments/assets/a74eeabd-976f-4d9c-8af9-f728a2d89f55" />
+  <img width="943" height="474" alt="image" src="https://github.com/user-attachments/assets/dd196c9f-ff91-46d1-829f-52da635e6299" />
 
-  This is a code bundle for Roomie project. The original project is available at https://www.figma.com/design/3iWuT8XojV9vYaXpXNWick/Roomie-project.
+
+
+  
 
   ## Running the code
 
